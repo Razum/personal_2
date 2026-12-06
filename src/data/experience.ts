@@ -11,14 +11,14 @@ export const experience: ExperienceEntry[] = [
     title: "Lead / Senior Full Stack Engineer",
     company: "NDA",
     description:
-      "Architected and built a modular platform for creating, configuring, and managing AI agents. Developed a client portal with real-time analytics and AI agent management, making complex functionality accessible to non-technical users. Engineered a rapid AI agent creation solution with white-label capabilities, generating 150+ qualified leads. Built an embeddable agent builder and a scalable white-label system for partner branding. Contributed to architecture, technical direction, and direct client work.",
+      "Architected a modular platform for building and managing AI agents, with a client portal that gives non-technical users real-time analytics. Built a rapid white-label agent creation solution that generated 150+ qualified leads, plus an embeddable agent builder for customers' own websites. Shaped architecture and technical direction while working directly with clients.",
   },
   {
     period: "Nov 2022 – Apr 2023",
     title: "Senior Front-End Developer",
     company: "MWDN",
     description:
-      "Projects: Stakelab. Architected a WEB3 application ecosystem using a monorepo, enabling efficient code reuse across multiple projects. Designed a custom UI component library and collaborated with backend engineers on API design. Led Agile adoption across the team.",
+      "Built Stakelab, a Web3 application ecosystem in a monorepo, enabling efficient code reuse across multiple projects. Designed a custom UI component library and collaborated with backend engineers on API design. Led Agile adoption across the team.",
   },
   {
     period: "Apr 2021 – Nov 2022",

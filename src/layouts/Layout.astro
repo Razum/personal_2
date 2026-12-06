@@ -9,6 +9,9 @@ const {
   description = 'Lead / senior full-stack engineer with 15+ years building web products, AI agent platforms, and scalable SaaS – with care for how those systems feel to use.',
 } = Astro.props;
 
+const ogImage = new URL('/og-image.png', Astro.site).href;
+const ogImageAlt = 'Roman Razumieienko – Lead / Senior Full Stack Engineer';
+
 import '@/styles/global.css';
 ---
 
@@ -29,9 +32,16 @@ import '@/styles/global.css';
     <meta property="og:description" content={description} />
     <meta property="og:url" content="https://razumieienko.com/" />
     <meta property="og:locale" content="en_US" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
