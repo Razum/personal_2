@@ -5,6 +5,17 @@ export interface SkillCategory {
 
 export const skills: SkillCategory[] = [
   {
+    category: 'AI & Product',
+    items: [
+      'AI Agents',
+      'AI Product Engineering',
+      'SaaS Applications',
+      'White-Label Platforms',
+      'System Design',
+      'Software Architecture',
+    ],
+  },
+  {
     category: 'Core Technologies',
     items: [
       'JavaScript',
@@ -96,7 +107,6 @@ export const skills: SkillCategory[] = [
       'GitLab CI',
       'Agile',
       'Scrum',
-      'Architecture',
       'Team Leadership',
       'Mentorship',
       'Code Review',

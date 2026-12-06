@@ -1,14 +1,14 @@
 # razumieienko.com
 
-Personal portfolio website for Roman Razumieienko — UI/UX Lead Developer with 15+ years of experience building polished digital experiences across healthcare, fintech, entertainment, gaming, telecom, and AI.
+Personal portfolio website for Roman Razumieienko – Lead / Senior Full Stack Engineer with 15+ years of experience building web applications, AI agent platforms, and scalable SaaS across AI, eCommerce, hospitality, healthcare, entertainment, and media.
 
 ## Sections
 
-- **Hero** — animated canvas background with introductory tagline
-- **About** — bio, portrait, and key career statistics
-- **Experience** — timeline of professional roles and accomplishments
-- **Skills** — categorized technical and leadership skill set
-- **Contact** — email and social links (LinkedIn, GitHub, Wellfound, Xing)
+- **Hero** – animated canvas background with introductory tagline
+- **About** – bio, portrait, and key career statistics
+- **Experience** – timeline of professional roles and accomplishments
+- **Skills** – categorized technical and leadership skill set
+- **Contact** – email and social links (LinkedIn, GitHub, Wellfound, Xing)
 
 ## Tech stack
 
